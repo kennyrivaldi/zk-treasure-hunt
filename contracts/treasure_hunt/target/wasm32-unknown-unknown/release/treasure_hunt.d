@@ -1,0 +1,1 @@
+/Users/kennyrivaldi/Downloads/zk-treasure-hunt/contracts/treasure_hunt/target/wasm32-unknown-unknown/release/treasure_hunt.wasm: /Users/kennyrivaldi/Downloads/zk-treasure-hunt/contracts/treasure_hunt/src/lib.rs

@@ -1,0 +1,8 @@
+# Secret treasure location (private)
+secret_x = "3"
+secret_y = "7"
+
+# Public inputs
+guess_x = "1"
+guess_y = "4"
+distance = "5"
